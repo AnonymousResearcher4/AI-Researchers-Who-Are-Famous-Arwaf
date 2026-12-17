@@ -10,7 +10,7 @@
 
 | 人物／角色 | 报道 | English |
 | --- | --- | --- |
-| 匿名评审R29m，单位未公开 | [“40个问题”审稿争议](01-ICLR-40问/README.md) | [Eighty review items](01-ICLR-40问/README.en.md) |
+| 武汉理工大学--郑文博 | [“40个问题”哥--Wenbo Zheng审稿争议](01-ICLR-40问/README.md) | [Eighty review items](01-ICLR-40问/README.en.md) |
 | 孙俊涵，浙江大学；Yao Zhang，武汉大学 | [“彻底解决JEPA”与360°-JEPA](02-JEPA-Junhan-Sun/README.md) | [“Solved JEPA” and 360°-JEPA](02-JEPA-Junhan-Sun/README.en.md) |
 | Dongting Li、Xinheng He、Jingjie Ning、Jianzhu Ma | [三篇同署名ICLR稿件撤稿](03-ICLR-三篇论文/README.md) | [Three withdrawn ICLR submissions](03-ICLR-三篇论文/README.en.md) |
 | 匿名评审；公开分享者Yiping Lu | [“Adam是谁”审稿争议](04-NeurIPS-Adam/README.md) | [“Who/what is Adam?”](04-NeurIPS-Adam/README.en.md) |
