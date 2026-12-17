@@ -1,6 +1,6 @@
 # AI圈观察 · ARWAF
 
-##欢迎来到AI圈子神人大赏！！！在这里你将看到各种各样的神人！
+**[本质哥张林 Wenbo Zheng 清华一稿多投ICLR] 欢迎来到AI圈子神人大赏！！！在这里你将看到各种各样的神人！包括但不限于Wenbo Zheng, ICLR一稿多投清华师生, 本质哥张林等等...**
 
 [简体中文](README.md) | [English](README.en.md)
 
