@@ -2,13 +2,15 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
+**[“Essence Bro” Zhang Lin, Wenbo Zheng, and Tsinghua’s ICLR Duplicate-Submission Controversy] Welcome to the AI Hall of Infamy!!! Here you’ll meet all kinds of notorious figures—including Wenbo Zheng, the Tsinghua faculty and students involved in the ICLR duplicate-submission controversy, “Essence Bro” Zhang Lin, and more...**
+
 From “I’ve completely solved JEPA” to “Who/what is Adam?”: public statements, research disputes, and subsequent responses, connected to their source material.
 
 Every article has a complete Chinese and English edition, including an opening hook, the events, quotations, evidence images, source links, and a closing reflection.
 
 | People / roles | English article | 中文 |
 | --- | --- | --- |
-| Anonymous reviewer R29m; institution not disclosed | [Eighty review items and the “40 questions” controversy](01-ICLR-40问/README.en.md) | [中文](01-ICLR-40问/README.md) |
+| Wuhan University of Technology — Wenbo Zheng| [The “40 Questions” Guy — Wenbo Zheng’s Peer-Review Controversy](01-ICLR-40问/README.md)](01-ICLR-40问/README.en.md) | [中文](01-ICLR-40问/README.md) |
 | Junhan Sun, Zhejiang University; Yao Zhang, Wuhan University | [“Solved JEPA” and 360°-JEPA](02-JEPA-Junhan-Sun/README.en.md) | [中文](02-JEPA-Junhan-Sun/README.md) |
 | Dongting Li, Xinheng He, Jingjie Ning, Jianzhu Ma | [Three withdrawn ICLR submissions](03-ICLR-三篇论文/README.en.md) | [中文](03-ICLR-三篇论文/README.md) |
 | Anonymous reviewer; public sharer Yiping Lu | [“Who/what is Adam?”](04-NeurIPS-Adam/README.en.md) | [中文](04-NeurIPS-Adam/README.md) |
