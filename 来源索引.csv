@@ -1,0 +1,38 @@
+﻿编号,来源,链接,类型,核查范围,检索日
+01,Reddit 讨论原帖,https://www.reddit.com/r/MachineLearning/comments/1oyce03/d_a_reviewer_posted_40_weaknesses_and_40_questions/,讨论原帖,标题使用 40 加 40，正文主动更正链接并列出 3 个论坛。,2026-12-17
+01,虎嗅转载的截图报道,https://m.huxiu.com/aibrief/10047.html,二手报道,见第一则案例。不能用报道猜测评审身份。,2026-12-17
+01,ICLR 的事故说明,https://blog.iclr.cc/2025/12/03/iclr-2026-response-to-security-incident/,会议声明,核对 11 月 27 日事件及处置，未确认具体评审身份。,2026-12-17
+02,IT 之家首篇报道,https://www.ithome.com/1/042/206.htm,媒体报道,12 月 15 日，含声明配图。,2026-12-17
+02,第三方截图存档,https://github.com/hhxpoint/solved-jepa,第三方整理,追踪公开发言及以往项目。,2026-12-17
+02,X 原帖地址,https://x.com/DavidSunok47/status/2132123317746499813,原帖定位,原始声明地址，另见媒体报道及公开存档。,2026-12-17
+02,JEPA Guide 的时间线,https://jepaguide.com/is-jepa-solved,第三方整理,核对 12 月 14 日 LeCun 回复的语境。,2026-12-17
+02,12 月 15 日的抖音解说,https://www.douyin.com/video/7719220925048179978,抖音公开索引,读到文案与发布日期，未逐帧核验。,2026-12-17
+02,12 月 16 日的抖音解说,https://www.douyin.com/video/7719867724814046847,抖音公开索引,读到文案与发布日期，未逐帧核验。,2026-12-17
+02,12 月 17 日的后续报道,https://m.ithome.com/html/1043216.htm,媒体报道,当日上午已出现两个第三方实现。,2026-12-17
+02,open_solved_jepa,https://github.com/vanwayplus/open_solved_jepa,项目声明,README 明确标注非官方复现。,2026-12-17
+02,Roll-JEPA,https://github.com/teee000/Roll-JEPA,第三方项目,来源为后续报道所列项目，不代表声明者发布。,2026-12-17
+03,#16081 RAFA,https://openreview.net/forum?id=aRCnhTjvwp,稿件入口,第 30 页表 13。论文计时表。,2026-12-17
+03,#16089 PODA,https://openreview.net/forum?id=Ts4GQeHYvY,稿件入口,第 18 页表 8。论文计时表。,2026-12-17
+03,ICLR 2027 作者指南,https://iclr.cc/Conferences/2027/AuthorGuidelines,会议政策,参见 Dual Submission Policy 与撤稿规定。,2026-12-17
+04,机器之心的报道,https://finance.sina.com.cn/roll/2025-07-25/doc-infhswis8111890.shtml,报道转载,新浪转载，2025 年 7 月 25 日。含评审摘句。,2026-12-17
+04,腾讯云转载页,https://cloud.tencent.com/developer/news/2797305,同源转载,与新浪稿同源，不能算第二位独立证人。,2026-12-17
+04,Adam 原论文,https://arxiv.org/abs/1412.6980,研究论文,用于确认优化方法的名称，不证明该评审的真实性。,2026-12-17
+06,极客范相关文章,https://www.geekfan.net/news/1217436738.html,转载报道,具身智能创投圈的相关报道。,2026-12-17
+07,ACM MM 官方获奖名单,https://2026.acmmm.org/site/awards.html,会议名单,列有 17 篇最佳论文，包含 CPE。,2026-12-17
+07,CPE 论文,https://guangweigao.github.io/paper/26-ACMMM-CPE.pdf#page=1,研究论文,DOI 10.1145/3767308.3835165，核对文末三条引用。,2026-12-17
+07,前途科技的报道,https://www.accesspath.com/ai-models/acm-mworamqzofb6,采访转述,含通讯作者回应和主席团收到申请的报道。,2026-12-17
+07,PaperWeekly 的复现梳理,https://www.shuwu5.cn/article/7131.html,转载与配图,11 月 19 日。涉及复现条件和引用疑问。,2026-12-17
+07,DBLP 书目,https://dblp.org/rec/journals/twc/LiZZC20.html,文献数据库,第 47 条同题记录，DOI 10.1109/TWC.2019.2946140。,2026-12-17
+07,ECCV 论文目录,https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/4080_ECCV_2022_paper.php,会议论文目录,第 51 条原论文的两位作者拼写。,2026-12-17
+01,VGR原始评审与Meta Review,https://openreview.net/forum?id=kDhAiaGzrn,原始公开记录,核对R29m两组各40段、评分4及置信度5、AC说明与Poster状态,2026-12-17
+02,360-JEPA arXiv,https://arxiv.org/abs/2612.22573,论文版本记录,v1和v2时间、作者、作者报告的实验摘要,2026-12-17
+02,360-JEPA项目页,https://deepcybo-physai.github.io/360-JEPA/,团队项目页,作者单位、研究任务、演示与代码入口,2026-12-17
+02,Yao Zhang发言镜像,https://www.sotwe.com/Sofilyzia_1,公开镜像,借用completely solved句式；未直接读取X原帖,2026-12-17
+03,MOSAIC公开署名,https://openreview.net/forum?id=A2g2PMJBk1,OpenReview页面,作者单位及Withdrawn Submission状态,2026-12-17
+03,Ma Laboratory,https://majianzhu.com/,个人实验室主页,Jianzhu Ma的清华大学任职信息。,2026-12-17
+06,工具研究员小Lin笔记,https://xhslink.com/o/jdfLB8CwNT,小红书转述,帖子介绍与融资群聊转述,2026-12-17
+03,Dongting Li个人主页,https://ldt29.github.io/,作者个人主页,清华AIR博士生及Jianzhu Ma导师关系,
+03,清华AIR教师介绍,https://air.tsinghua.edu.cn/info/1046/1830.htm,学校官网,马剑竹任职、博士生导师身份,
+02,JEPA.fyi回复转录,https://jepa.fyi/pulse/solved-jepa-tracker/,公开帖文追踪站,补充LLM路线评论的转录出处，不作为独立实验依据,
+06,相关小红书笔记入口,https://www.xiaohongshu.com/explore/6b2384170000000026013a6e,笔记分享链接与截图,正文描述依据截图中的账号、标题和聊天内容；链接作为相关入口,
+02,360-JEPA官方展示仓库,https://github.com/DeepCybo-PhysAI/360-JEPA,项目仓库,仓库为展示页源码与资源，项目页Code按钮提示尚未发布研究代码,
