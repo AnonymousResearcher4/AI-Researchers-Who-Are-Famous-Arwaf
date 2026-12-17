@@ -1,4 +1,4 @@
-# “40个问题”审稿争议-单位未公开-匿名评审R29m
+# “40个问题考考你”--武汉理工大学--Wenbo Zheng
 
 [简体中文](README.md) | [English](README.en.md)
 
@@ -10,7 +10,9 @@
 
 > **综合评价（主观）**　评审的价值在于抓住关键，列得长也应当问得准。
 
-**主人公**　VGR论文的匿名评审R29m，公开评审记录未披露其姓名和单位。
+**争议人物**　网络曝光与讨论指向**武汉理工大学副教授郑文博**；本文同时保留VGR评审代号 **R29m**，方便对照原始评语。[头条帖子及配图](https://www.toutiao.com/w/1850034904519680/?wid=1797497928378)｜[校方教师介绍](https://ai.whut.edu.cn/szdw/jsml/202509/t20250919_1349693.shtml)
+
+**维护日期**　2026年12月17日；本次补充人物、社交平台帖子与报道来源。
 
 **案例原文**　VGR论文页面的评审代号为 **R29m**，可据此定位完整评审。
 
@@ -46,6 +48,14 @@
 
 原讨论还列出 [8qk6eUnvbH](https://openreview.net/forum?id=8qk6eUnvbH) 与 [GlXyFjUbfN](https://openreview.net/forum?id=GlXyFjUbfN)。三篇论文均出现在原帖的讨论范围内。
 
+## 从80项意见到姓名曝光：郑文博进入舆论中心
+
+讨论很快从“这份评审问了什么”，转向“是谁在这样审稿”。2025年11月28日，[英明果断山雀发布的头条帖子](https://www.toutiao.com/w/1850034904519680/?wid=1797497928378)将事件描述为武汉理工一名教师在匿名信息泄露后卷入的审稿风波，质疑其使用AI、给出80项意见，并将相似评语用于三篇投稿。帖子转发的评论截图中出现了 **Wenbo Zheng** 和 **Wuhan University of Technology** 的资料字段，网络讨论由此指向郑文博。[校方教师介绍](https://ai.whut.edu.cn/szdw/jsml/202509/t20250919_1349693.shtml)列明，他是武汉理工大学计算机与人工智能学院副教授。
+
+小红书上的讨论则呈现了争议的情绪温度。[踏月寻梦的帖子](https://www.xiaohongshu.com/search_result/691b2518000000001b032dd1?xsec_token=AB16rYVJzM2QwZZdxzwmcEkyCaA2T9XituMrD0axo20Tc=&xsec_source=pc_search)围绕40条建议及评论区交锋展开，其更新文字称，相关评审后来上调了评分，其中一篇被加到10分。这是发帖人对后续变化的描述；本文前述VGR的4分记录仍单独对应R29m评审。[Tree自爆小卡的另一篇帖子](https://www.xiaohongshu.com/search_result/69298843000000001e02df6f?xsec_token=ABToOCfg-9XTud8Jp-3mu3oANUrdEXLxagSRDsBZ04Exg=&xsec_source=pc_search)则聚焦评论区激烈的嘲讽与人身攻击。大量问题、低分与高置信度的组合，让本来发生在论文论坛里的专业分歧变成了社交平台上的围观事件。
+
+11月29日，[搜狐号“蝴蝶花雨话教育”的文章](https://www.sohu.com/a/959786835_121183483)继续报道这场风波，可见正文将人物称为武汉理工大学“副教授郑某”，标题把焦点放在AI生成评审意见上。AI是否取代了专业判断、同一套要求是否被机械复用，成为这些帖子与报道的主要质疑。对于评审质量的讨论，最终仍需要回到具体意见与论文内容的对应关系。
+
 ## 后来怎样了？VGR最终被录用
 
 截至2026年12月17日，VGR页面显示 **ICLR 2026 Poster**。领域主席的Meta Review说明，评估时跳过相关争论，以减少与论文本身无关的讨论干扰。主席同时指出，这一处理不等于认定原评审存在不专业行为，并反对人身攻击。关于这一过程的说明，可在[同一论文页面](https://openreview.net/forum?id=kDhAiaGzrn)的Meta Review查看。
@@ -54,6 +64,11 @@
 
 ## 证据入口
 
+- [武汉理工大学教师介绍：郑文博](https://ai.whut.edu.cn/szdw/jsml/202509/t20250919_1349693.shtml)，姓名、职称与工作单位。
+- [头条：英明果断山雀，2025年11月28日](https://www.toutiao.com/w/1850034904519680/?wid=1797497928378)，事件叙述及含姓名、单位字段的转发截图。
+- [小红书：踏月寻梦的40条建议帖子](https://www.xiaohongshu.com/search_result/691b2518000000001b032dd1?xsec_token=AB16rYVJzM2QwZZdxzwmcEkyCaA2T9XituMrD0axo20Tc=&xsec_source=pc_search)，评审争议与发帖人关于调分的更新。
+- [小红书：Tree自爆小卡的相关讨论](https://www.xiaohongshu.com/search_result/69298843000000001e02df6f?xsec_token=ABToOCfg-9XTud8Jp-3mu3oANUrdEXLxagSRDsBZ04Exg=&xsec_source=pc_search)，社交平台上的评论交锋。
+- [搜狐号：蝴蝶花雨话教育，2025年11月29日](https://www.sohu.com/a/959786835_121183483)，关于“副教授郑某”和AI审稿争议的报道；部分内容需登录查看。
 - [VGR原论文、R29m完整评审、Meta Review及录用状态](https://openreview.net/forum?id=kDhAiaGzrn)。
 - [Reddit讨论](https://www.reddit.com/r/MachineLearning/comments/1oyce03/d_a_reviewer_posted_40_weaknesses_and_40_questions/)，原帖更正与三个链接。
 - [虎嗅转载](https://m.huxiu.com/aibrief/10047.html)，争议传播的二手材料。

@@ -1,4 +1,4 @@
-# The “40 questions” review controversy — Institution undisclosed — Anonymous reviewer R29m
+# 40 Questions to Test You — Wuhan University of Technology — Wenbo Zheng
 
 [简体中文](README.md) | [English](README.en.md)
 
@@ -10,7 +10,9 @@ Forty weaknesses and forty questions triggered a debate about reviewing. The ori
 
 > **Editorial assessment** — A review earns its value by identifying what matters. A long list still needs well-targeted questions.
 
-**Main figure:** VGR’s anonymous reviewer R29m. The public review record does not disclose the reviewer’s name or institution.
+**Person at the center of the online controversy:** Online posts and circulated screenshots pointed to **Wenbo Zheng (郑文博), an associate professor at Wuhan University of Technology**. The VGR review remains identified here as **R29m** so readers can consult the original text. [Toutiao post and screenshots](https://www.toutiao.com/w/1850034904519680/?wid=1797497928378) | [University profile](https://ai.whut.edu.cn/szdw/jsml/202509/t20250919_1349693.shtml)
+
+**Updated:** December 17, 2026. This update adds the person named in online discussion, social posts, and reporting.
 
 **Original record:** R29m identifies the review on the VGR paper’s forum.
 
@@ -46,6 +48,14 @@ A [Huxiu repost](https://m.huxiu.com/aibrief/10047.html) described the long-revi
 
 The initial thread also links [8qk6eUnvbH](https://openreview.net/forum?id=8qk6eUnvbH) and [GlXyFjUbfN](https://openreview.net/forum?id=GlXyFjUbfN). All three papers appeared in that discussion; their inclusion does not establish that they shared a reviewer.
 
+## From 80 review items to a name: Wenbo Zheng enters the controversy
+
+Discussion soon moved from the review’s contents to the reviewer’s identity. A [Toutiao post by 英明果断山雀](https://www.toutiao.com/w/1850034904519680/?wid=1797497928378), dated November 28, 2025, described a Wuhan University of Technology teacher becoming embroiled in the dispute after an anonymity breach. It alleged AI-assisted reviewing, 80 review items, and similar comments across three submissions. A reposted comment screenshot displayed profile fields reading **Wenbo Zheng** and **Wuhan University of Technology**, linking the online discussion to Zheng. His [university faculty profile](https://ai.whut.edu.cn/szdw/jsml/202509/t20250919_1349693.shtml) lists him as an associate professor in the School of Computer Science and Artificial Intelligence.
+
+Xiaohongshu posts capture how heated the dispute became. A [post by 踏月寻梦](https://www.xiaohongshu.com/search_result/691b2518000000001b032dd1?xsec_token=AB16rYVJzM2QwZZdxzwmcEkyCaA2T9XituMrD0axo20Tc=&xsec_source=pc_search) discussed the 40-item review and exchanges in the comments. An update from its author said the reviewer subsequently raised scores, including one to 10. That is the poster’s account of later developments; the VGR rating of 4 discussed above refers separately to the R29m record. A [post by Tree自爆小卡](https://www.xiaohongshu.com/search_result/69298843000000001e02df6f?xsec_token=ABToOCfg-9XTud8Jp-3mu3oANUrdEXLxagSRDsBZ04Exg=&xsec_source=pc_search) focused on ridicule and personal attacks in the discussion. The combination of an unusually long list, a low rating, and high confidence carried the disagreement beyond the paper forum.
+
+On November 29, a [Sohu-hosted article by 蝴蝶花雨话教育](https://www.sohu.com/a/959786835_121183483) covered the controversy, referring in its visible text to an associate professor surnamed Zheng at Wuhan University of Technology. Its headline alleged AI-generated reviews. Whether AI displaced professional judgment and whether a template was mechanically reused were central accusations in these posts and reports. Assessing review quality still requires comparing the individual requests with the papers themselves.
+
 ## What happened later: VGR was accepted
 
 As of December 17, 2026, VGR’s page shows **ICLR 2026 Poster**. The area chair’s Meta Review explains that the associated dispute was set aside to reduce discussion unrelated to the paper itself. The chair also says that this treatment does not establish unprofessional conduct by the original reviewer and opposes personal attacks. The explanation is available on the [same forum](https://openreview.net/forum?id=kDhAiaGzrn).
@@ -54,6 +64,11 @@ The [ICLR security-incident statement](https://blog.iclr.cc/2025/12/03/iclr-2026
 
 ## Evidence and sources
 
+- [University faculty profile for 郑文博](https://ai.whut.edu.cn/szdw/jsml/202509/t20250919_1349693.shtml): name, position, and affiliation.
+- [Toutiao post by 英明果断山雀, November 28, 2025](https://www.toutiao.com/w/1850034904519680/?wid=1797497928378): allegations and reposted screenshots with name and institution fields.
+- [Xiaohongshu post by 踏月寻梦](https://www.xiaohongshu.com/search_result/691b2518000000001b032dd1?xsec_token=AB16rYVJzM2QwZZdxzwmcEkyCaA2T9XituMrD0axo20Tc=&xsec_source=pc_search): the review dispute and the poster’s score-update account.
+- [Xiaohongshu post by Tree自爆小卡](https://www.xiaohongshu.com/search_result/69298843000000001e02df6f?xsec_token=ABToOCfg-9XTud8Jp-3mu3oANUrdEXLxagSRDsBZ04Exg=&xsec_source=pc_search): discussion of the exchanges online.
+- [Sohu-hosted article by 蝴蝶花雨话教育, November 29, 2025](https://www.sohu.com/a/959786835_121183483): coverage referring to an associate professor surnamed Zheng; some content requires login.
 - [VGR paper, full R29m review, Meta Review, and acceptance](https://openreview.net/forum?id=kDhAiaGzrn).
 - [Reddit thread](https://www.reddit.com/r/MachineLearning/comments/1oyce03/d_a_reviewer_posted_40_weaknesses_and_40_questions/), including the corrected link and three forums.
 - [Huxiu repost](https://m.huxiu.com/aibrief/10047.html), a secondary account of the public discussion.
